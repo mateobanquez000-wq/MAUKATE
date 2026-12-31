@@ -109,7 +109,7 @@ label{display:flex;gap:12px;align-items:center;min-height:44px}input{width:20px;
 <div id="bar" hidden><button class="l" id="clr">Vaciar</button><a class="b" id="send" target="_blank" rel="noopener"></a></div>
 <script>
 const SALSAS=['Chimichurri','BBQ de panela','Maracuyá picante','Ajo y finas hierbas','Ají de lulo'];
-const $=i=>document.getElementById(i),wa=t=>'https://wa.me/573002198609?text='+encodeURIComponent(t),money=n=>'$'+n.toLocaleString('es-CO');
+const $=i=>document.getElementById(i),wa=t=>'https://wa.me/573002189609?text='+encodeURIComponent(t),money=n=>'$'+n.toLocaleString('es-CO');
 let cart=[],dish,qty=1;
 SALSAS.forEach(s=>$('sf').insertAdjacentHTML('beforeend','<label><input type="checkbox" value="'+s+'">'+s+'</label>'));
 function openDish(d){dish=d;qty=1;$('n').value=1;$('dn').textContent=d.name;$('sf').hidden=d.sweet;$('sf').querySelectorAll('input').forEach(i=>i.checked=false);$('d').showModal()}
